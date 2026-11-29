@@ -5,8 +5,10 @@ Uygulama `https://yrift.github.io/maneki-notes/neko_notes.json` adresini 12 saat
 
 - **Yalnız metin buradan gelir.** Puan ve derece (大吉…凶) uygulamada hesaplanır.
 - Uygulama, `tool/validate.py`'deki kurallardan birini tutmayan dosyanın **tamamını** reddeder:
-  eksik dil, bilinmeyen derece/bağlam/renk/eşya, tekrar eden kimlik, kötü derecede çaresiz kart,
+  eksik dil, bilinmeyen derece/renk/eşya, tekrar eden kimlik, kötü derecede çaresiz kart,
   derecede genel (`any`) kart olmaması, `schema` > 1. O durumda eldeki son sağlam havuz kalır.
+- Bilinmeyen **bağlam** dosyayı bozmaz (1.0.22+): eski sürüm o kartı seçmez. Yeni bir bağlam eklemeden önce
+  `tool/validate.py`'deki `CTX`'e ekle ve o bağlamı tanıyan sürümün yaygınlaşmasını bekle.
 - `version` her değişiklikte BÜYÜMELİ (gece işi `YYYYMMDDHH` yazar). Uygulama daha eski sürümü almaz.
 
 ## Haftalık kart üretimi

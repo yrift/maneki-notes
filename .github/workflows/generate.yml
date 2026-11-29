@@ -3,8 +3,10 @@
 name: Yeni fal kartları
 
 on:
-  schedule:
-    - cron: "0 1 * * 1" # Pazartesi 01:00 UTC (Japonya 10:00)
+  # Haftalık çalışma KAPALI (29 Kas 2026): Gemini ön ödeme kredisi bitti (HTTP 402).
+  # Kredi yüklenince ya da ücretsiz katman anahtarı konunca aşağıdaki iki satırın başındaki # kaldırılır.
+  # schedule:
+  #   - cron: "0 1 * * 1" # Pazartesi 01:00 UTC (Japonya 10:00)
   workflow_dispatch:
     inputs:
       count:

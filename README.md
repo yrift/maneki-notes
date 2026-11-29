@@ -12,7 +12,8 @@ Uygulama `https://yrift.github.io/maneki-notes/neko_notes.json` adresini 12 saat
 - `version` her değişiklikte BÜYÜMELİ (gece işi `YYYYMMDDHH` yazar). Uygulama daha eski sürümü almaz.
 
 ## Haftalık kart üretimi
-`.github/workflows/generate.yml` her pazartesi Gemini Flash-Lite ile 24 kart yazar, denetler
+**Şu an otomatik çalışma kapalı** (Gemini kredisi bitti, 29 Kas 2026) — yalnız elle çalışır.
+`.github/workflows/generate.yml` (açıkken) her pazartesi Gemini Flash-Lite ile 24 kart yazar, denetler
 ve bir **PR** açar. PR açıklamasında Türkçe ve Japonca metin var; okuyup **Merge** edince yayına girer.
 Elle de çalıştırılabilir: Actions → "Yeni fal kartları" → Run workflow.
 

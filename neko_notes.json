@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026121810,
+ "version": 2026121812,
  "degreeNames": {
   "daikichi": {
    "tr": "Büyük Şans",
@@ -8956,6 +8956,1407 @@
     "de": "Teil ein altes Gruppenfoto",
     "es": "Comparte una foto antigua del grupo",
     "fr": "Partage une vieille photo de groupe"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_00",
+   "degree": "shokichi",
+   "topic": "money",
+   "ctx": "late",
+   "color": "yellow",
+   "item": "socks",
+   "time": "17:00–18:00",
+   "text": {
+    "tr": "Geç geldin ama küçük bir para şansı bekliyor; sarı çorapların çekmecesinde unutulmuş bir bozukluk olabilir.",
+    "en": "You came late, but a small money blessing waits — a forgotten coin may be hiding in your yellow-sock drawer.",
+    "ja": "遅めの来訪でも小さな金運が待ってるにゃ。靴下の引き出しに忘れた小銭があるかも。",
+    "de": "Spät gekommen, doch ein kleines Geldglück wartet – in der Sockenschublade liegt vielleicht eine vergessene Münze.",
+    "es": "Llegaste tarde, pero te espera una pequeña suerte con el dinero: quizá haya una moneda olvidada entre los calcetines.",
+    "fr": "Tu arrives tard, mais une petite chance d'argent t'attend : une pièce oubliée dort peut-être dans le tiroir à chaussettes."
+   },
+   "action": {
+    "tr": "Yarın için bir harcamayı şimdiden iptal et",
+    "en": "Cross one planned purchase off tomorrow's list",
+    "ja": "明日の買い物をひとつ取り消す",
+    "de": "Streich einen geplanten Kauf für morgen",
+    "es": "Tacha una compra prevista para mañana",
+    "fr": "Raye un achat prévu pour demain"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_01",
+   "degree": "suekichi",
+   "topic": "love",
+   "ctx": "rain",
+   "color": "navy",
+   "item": "notebook",
+   "time": "09:00–10:00",
+   "text": {
+    "tr": "Yağmur aşk şansını biraz yavaşlatıyor; bugün söyleyemediklerini lacivert defterine yaz, cesaret sonra gelir.",
+    "en": "Rain slows love luck a little — write what you can't say yet in a navy notebook; courage comes later.",
+    "ja": "雨で恋愛運はゆっくりめにゃ。まだ言えない気持ちは紺のノートへ。勇気はあとから来る。",
+    "de": "Regen bremst das Liebesglück ein wenig – schreib Ungesagtes in ein dunkelblaues Heft, der Mut kommt später.",
+    "es": "La lluvia frena un poco la suerte en el amor: escribe lo que aún no dices en un cuaderno azul marino.",
+    "fr": "La pluie ralentit un peu la chance en amour : écris ce que tu n'oses pas dire dans un carnet bleu marine."
+   },
+   "action": {
+    "tr": "Söyleyemediğin bir cümleyi deftere yaz",
+    "en": "Write one unsaid sentence in a notebook",
+    "ja": "言えない一文をノートに書く",
+    "de": "Schreib einen ungesagten Satz ins Heft",
+    "es": "Escribe en un cuaderno una frase que no dijiste",
+    "fr": "Écris dans un carnet une phrase jamais dite"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve yağmur dinince ona kısa bir 'iyi akşamlar' gönder; aşk sabırlıya güler.",
+    "en": "Tie your fortune and send a short 'good evening' once the rain stops — love smiles on patience.",
+    "ja": "おみくじを結んで、雨がやんだら短く「こんばんは」を送ろう。恋は待つ人に笑うにゃ。",
+    "de": "Bind dein Los an und schick nach dem Regen ein kurzes „Guten Abend“ – Liebe mag Geduld.",
+    "es": "Ata tu fortuna y, cuando pare la lluvia, envía un «buenas noches»: el amor premia la paciencia.",
+    "fr": "Noue ta fortune et, la pluie passée, envoie un petit « bonsoir » : l'amour aime la patience."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_02",
+   "degree": "chukichi",
+   "topic": "friends",
+   "ctx": "butsumetsu",
+   "color": "orange",
+   "item": "pillow",
+   "time": "20:00–21:00",
+   "text": {
+    "tr": "Butsumetsu sakin geçse de dostluk şansın orta karar; bir arkadaşı evde yastık sohbetine çağır, gürültüsüz bir gün.",
+    "en": "Butsumetsu keeps things quiet, yet friendship luck is solid — invite a friend over for a cosy pillow-and-chat evening.",
+    "ja": "仏滅で静かでも友情運はまずまずにゃ。友だちを家に呼んで、クッション並べておしゃべりを。",
+    "de": "Butsumetsu ist still, doch das Freundesglück hält – lad jemanden zu einem gemütlichen Kissen-Plauderabend ein.",
+    "es": "Butsumetsu es tranquilo, pero la suerte con amigos aguanta: invita a alguien a charlar entre cojines en casa.",
+    "fr": "Butsumetsu est calme, mais la chance amicale tient bon : invite un ami pour papoter entre les coussins."
+   },
+   "action": {
+    "tr": "Bir arkadaşı evde sakin bir sohbete çağır",
+    "en": "Invite a friend over for a quiet chat",
+    "ja": "友だちを家でのんびり話に誘う",
+    "de": "Lad jemanden zu einem ruhigen Gespräch ein",
+    "es": "Invita a un amigo a casa a charlar tranquilos",
+    "fr": "Invite un ami chez toi pour discuter au calme"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_03",
+   "degree": "suekichi",
+   "topic": "luck",
+   "ctx": "cloudy",
+   "color": "gold",
+   "item": "mandarin",
+   "time": "22:00–23:00",
+   "text": {
+    "tr": "Bulutlar şansı biraz örtüyor ama altında bir şey olgunlaşıyor; bir mandalina soy, kokusu günü aydınlatsın.",
+    "en": "Clouds cover luck a little, but something is ripening underneath — peel a mandarin and let its scent brighten the day.",
+    "ja": "雲が運を少し隠してるけど、下で何かが熟してるにゃ。みかんをむいて香りで一日を明るく。",
+    "de": "Wolken verdecken das Glück ein wenig, doch darunter reift etwas – schäl eine Mandarine, ihr Duft hellt den Tag auf.",
+    "es": "Las nubes tapan un poco la suerte, pero algo madura debajo: pela una mandarina y deja que su aroma alegre el día.",
+    "fr": "Les nuages voilent un peu la chance, mais quelque chose mûrit dessous : épluche une mandarine, son parfum éclaire la journée."
+   },
+   "action": {
+    "tr": "Bugün bir meyveyi yavaşça, tadını çıkararak ye",
+    "en": "Eat one piece of fruit slowly today",
+    "ja": "今日は果物をゆっくり味わう",
+    "de": "Iss heute ein Stück Obst ganz langsam",
+    "es": "Come hoy una fruta despacio, saboreándola",
+    "fr": "Mange un fruit lentement aujourd'hui"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve kabuğu pencere önüne koy; bulut dağılınca şans kokuyu takip eder.",
+    "en": "Tie your fortune and set the peel by the window — when clouds part, luck follows the scent.",
+    "ja": "おみくじを結んで、皮を窓辺に置こう。雲が晴れたら運は香りをたどるにゃ。",
+    "de": "Bind dein Los an und leg die Schale ans Fenster – das Glück folgt dem Duft.",
+    "es": "Ata tu fortuna y deja la piel junto a la ventana: la suerte seguirá el aroma.",
+    "fr": "Noue ta fortune et pose l'écorce près de la fenêtre : la chance suivra le parfum."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_04",
+   "degree": "kichi",
+   "topic": "love",
+   "ctx": "snow",
+   "color": "gray",
+   "item": "keychain",
+   "time": "15:00–16:00",
+   "text": {
+    "tr": "Kar yağarken aşk şansı sıcacık; anahtarlığına küçük bir süs tak, kapıyı her açışında sevdiğini hatırla.",
+    "en": "Snow outside, warm love luck inside — add a small charm to your keyring and think of your dear one at every door.",
+    "ja": "雪の日は恋愛運がぽかぽかにゃ。キーホルダーに小さな飾りをつけて、扉ごとに大切な人を思って。",
+    "de": "Draußen Schnee, drinnen warmes Liebesglück – häng einen kleinen Anhänger an den Schlüsselbund und denk an deinen Schatz.",
+    "es": "Nieva fuera y la suerte en el amor está calentita: pon un dije en tu llavero y piensa en tu persona querida.",
+    "fr": "Neige dehors, chance amoureuse au chaud : ajoute un petit charme à ton porte-clés et pense à ton cœur à chaque porte."
+   },
+   "action": {
+    "tr": "Bugün sevdiğinle karda kısa bir yürüyüş yap",
+    "en": "Take a short snowy walk with your dear one",
+    "ja": "大切な人と雪の中を少し歩く",
+    "de": "Mach mit deinem Schatz einen kurzen Schneespaziergang",
+    "es": "Da un paseo corto por la nieve con tu persona querida",
+    "fr": "Fais une courte balade dans la neige avec ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_05",
+   "degree": "kyo",
+   "topic": "friends",
+   "ctx": "sunny",
+   "color": "green",
+   "item": "umbrella",
+   "time": "09:00–10:00",
+   "text": {
+    "tr": "Güneş parlıyor ama dostluk havası biraz gergin; bugün tartışmaya girme, şemsiyeni gölge için yanında tut.",
+    "en": "The sun is out, but friendship weather is a bit tense — skip arguments today and keep your umbrella for shade.",
+    "ja": "晴れでも友情の空気は少しピリピリにゃ。今日は言い争いを避けて、日よけに傘を持とう。",
+    "de": "Die Sonne scheint, doch zwischen Freunden ist es etwas angespannt – meide heute Streit und nimm den Schirm als Schatten mit.",
+    "es": "Hace sol, pero el ambiente con amigos está algo tenso: evita discusiones hoy y lleva el paraguas para la sombra.",
+    "fr": "Il fait beau, mais l'ambiance entre amis est tendue : évite les disputes aujourd'hui et garde ton parapluie pour l'ombre."
+   },
+   "action": {
+    "tr": "Bugün bir tartışmayı yarına ertele",
+    "en": "Put one argument off until tomorrow",
+    "ja": "言い争いはひとつ明日へ回す",
+    "de": "Verschieb einen Streit auf morgen",
+    "es": "Deja una discusión para mañana",
+    "fr": "Remets une dispute à demain"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve akşam güneş batarken o arkadaşa bir gülen yüz gönder; buz erir.",
+    "en": "Tie your fortune and send that friend a smiley at sunset — the ice melts.",
+    "ja": "おみくじを結んで、夕日のころその友だちに笑顔マークを。氷はとけるにゃ。",
+    "de": "Bind dein Los an und schick dem Freund bei Sonnenuntergang ein Lächeln – das Eis schmilzt.",
+    "es": "Ata tu fortuna y al atardecer mándale a ese amigo una carita sonriente: el hielo se derrite.",
+    "fr": "Noue ta fortune et envoie un sourire à cet ami au coucher du soleil : la glace fond."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_06",
+   "degree": "chukichi",
+   "topic": "home",
+   "ctx": "cloudy",
+   "color": "navy",
+   "item": "keychain",
+   "time": "07:00–08:00",
+   "text": {
+    "tr": "Bulutlu bir gün evde iyi şans getiriyor; anahtarlarını kapının yanında tek bir yere as, sabah telaşı biter.",
+    "en": "A cloudy day brings good luck at home — hang your keys in one spot by the door and morning rush disappears.",
+    "ja": "くもりの日は家に良い運にゃ。鍵を玄関の決まった場所にかければ、朝のバタバタが消える。",
+    "de": "Ein bewölkter Tag bringt Glück zu Hause – häng die Schlüssel an einen festen Platz an der Tür, die Morgenhektik verschwindet.",
+    "es": "Un día nublado trae buena suerte en casa: cuelga las llaves en un solo sitio junto a la puerta y adiós a las prisas.",
+    "fr": "Un jour gris porte chance à la maison : accroche tes clés à un seul endroit près de la porte, fini la course du matin."
+   },
+   "action": {
+    "tr": "Kapının önündeki ayakkabıları hizala",
+    "en": "Line up the shoes by the front door",
+    "ja": "玄関の靴をそろえる",
+    "de": "Stell die Schuhe an der Tür ordentlich hin",
+    "es": "Ordena los zapatos de la entrada",
+    "fr": "Range les chaussures de l'entrée"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_07",
+   "degree": "kichi",
+   "topic": "health",
+   "ctx": "taian",
+   "color": "red",
+   "item": "wallet",
+   "time": "20:00–21:00",
+   "text": {
+    "tr": "Taian'ın huzuru bedenine iyi geliyor; bugün asansör yerine merdiveni seç, kırmızı bir şey de cesaret versin.",
+    "en": "Taian's calm is good for your body — choose the stairs over the lift today, and let something red cheer you on.",
+    "ja": "大安のおだやかさは体にいいにゃ。今日はエレベーターより階段を。赤いものが応援してくれる。",
+    "de": "Taians Ruhe tut deinem Körper gut – nimm heute die Treppe statt des Aufzugs, etwas Rotes feuert dich an.",
+    "es": "La calma de Taian le sienta bien a tu cuerpo: hoy elige las escaleras en vez del ascensor, y que algo rojo te anime.",
+    "fr": "Le calme de Taian fait du bien à ton corps : prends l'escalier plutôt que l'ascenseur, et qu'un objet rouge t'encourage."
+   },
+   "action": {
+    "tr": "Bugün en az bir kez merdiveni kullan",
+    "en": "Take the stairs at least once today",
+    "ja": "今日は一度は階段を使う",
+    "de": "Nimm heute mindestens einmal die Treppe",
+    "es": "Sube por las escaleras al menos una vez hoy",
+    "fr": "Prends l'escalier au moins une fois aujourd'hui"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_08",
+   "degree": "kichi",
+   "topic": "money",
+   "ctx": "late",
+   "color": "yellow",
+   "item": "socks",
+   "time": "21:00–22:00",
+   "text": {
+    "tr": "Geç saatte bile para şansın uyanık; yarın için harcama listeni şimdi yaz, sabah cüzdan sana teşekkür eder.",
+    "en": "Even this late, money luck is awake — write tomorrow's spending list now and your wallet will thank you in the morning.",
+    "ja": "遅い時間でも金運は起きてるにゃ。明日の買い物リストを今書けば、朝お財布が喜ぶ。",
+    "de": "Auch so spät ist das Geldglück wach – schreib jetzt die Einkaufsliste für morgen, dein Geldbeutel dankt es dir.",
+    "es": "Aun tan tarde, la suerte con el dinero está despierta: escribe ya la lista de gastos de mañana y tu cartera lo agradecerá.",
+    "fr": "Même tard, la chance d'argent veille : écris maintenant la liste des dépenses de demain, ton porte-monnaie te remerciera."
+   },
+   "action": {
+    "tr": "Yatmadan yarının alışveriş listesini yaz",
+    "en": "Write tomorrow's shopping list before bed",
+    "ja": "寝る前に明日の買い物リスト",
+    "de": "Schreib vor dem Schlafen die Einkaufsliste für morgen",
+    "es": "Escribe la lista de la compra de mañana antes de dormir",
+    "fr": "Écris la liste de courses de demain avant de dormir"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_09",
+   "degree": "kichi",
+   "topic": "love",
+   "ctx": "any",
+   "color": "orange",
+   "item": "honey",
+   "time": "18:00–19:00",
+   "text": {
+    "tr": "Aşk şansı bugün bal gibi tatlı; sevdiğine küçük bir iltifat et, gününün en güzel cümlesi o olsun.",
+    "en": "Love luck is sweet as honey today — give your dear one a small compliment and make it the best line of their day.",
+    "ja": "今日の恋愛運ははちみつみたいに甘いにゃ。大切な人に小さなほめ言葉を贈って。",
+    "de": "Das Liebesglück ist heute süß wie Honig – mach deinem Schatz ein kleines Kompliment, den schönsten Satz des Tages.",
+    "es": "La suerte en el amor está dulce como la miel: hazle un pequeño cumplido a tu persona querida.",
+    "fr": "La chance en amour est douce comme le miel : fais un petit compliment à ton cœur, la plus belle phrase de sa journée."
+   },
+   "action": {
+    "tr": "Sevdiğine bir kaşık bal kadar tatlı bir söz söyle",
+    "en": "Say one honey-sweet word to your dear one",
+    "ja": "大切な人にはちみつみたいな一言を",
+    "de": "Sag deinem Schatz ein honigsüßes Wort",
+    "es": "Dile una palabra dulce como la miel a tu persona querida",
+    "fr": "Dis un mot doux comme le miel à ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_10",
+   "degree": "kyo",
+   "topic": "work",
+   "ctx": "cloudy",
+   "color": "yellow",
+   "item": "pen",
+   "time": "21:00–22:00",
+   "text": {
+    "tr": "Bulutlu bir iş günü, hatalar kolay olur; önemli bir şeyi göndermeden önce kalemle bir kez daha kontrol et.",
+    "en": "A cloudy workday where slips come easily — before sending anything important, check it once more, pen in hand.",
+    "ja": "くもりの仕事日はミスしやすいにゃ。大事なものは送る前にペンを持ってもう一度確認。",
+    "de": "Ein trüber Arbeitstag, Fehler passieren leicht – prüf Wichtiges vor dem Absenden noch einmal mit dem Stift in der Hand.",
+    "es": "Un día de trabajo nublado en el que es fácil fallar: antes de enviar algo importante, revísalo otra vez con un bolígrafo.",
+    "fr": "Journée de travail grise où l'erreur arrive vite : avant d'envoyer quelque chose d'important, relis-le stylo en main."
+   },
+   "action": {
+    "tr": "Bugün yalnız tek bir işe odaklan",
+    "en": "Focus on just one task at a time today",
+    "ja": "今日は一度にひとつの仕事だけ",
+    "de": "Konzentrier dich heute immer nur auf eine Aufgabe",
+    "es": "Céntrate hoy en una sola tarea a la vez",
+    "fr": "Concentre-toi sur une seule tâche à la fois"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve yarının ilk işini bir kâğıda yaz; sis kalkınca yol netleşir.",
+    "en": "Tie your fortune and write tomorrow's first task on paper — the fog will lift.",
+    "ja": "おみくじを結んで、明日最初の仕事を紙に書こう。霧が晴れれば道は見えるにゃ。",
+    "de": "Bind dein Los an und schreib die erste Aufgabe für morgen auf – der Nebel lichtet sich.",
+    "es": "Ata tu fortuna y apunta la primera tarea de mañana: la niebla se irá.",
+    "fr": "Noue ta fortune et note la première tâche de demain : le brouillard se lèvera."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_11",
+   "degree": "suekichi",
+   "topic": "home",
+   "ctx": "early",
+   "color": "red",
+   "item": "receipt",
+   "time": "18:00–19:00",
+   "text": {
+    "tr": "Erken kalktın, ev şansı henüz esniyor; eski fişleri ayıklamak için iyi bir sabah, şans düzenden sonra gelir.",
+    "en": "You're up early and home luck is still yawning — a good morning to sort old receipts; luck arrives after order.",
+    "ja": "早起きでも家の運はまだあくび中にゃ。古いレシートを整理するのにいい朝。運は片付けのあとに来る。",
+    "de": "Früh auf, und das Glück zu Hause gähnt noch – ein guter Morgen, um alte Kassenzettel zu sortieren.",
+    "es": "Madrugaste y la suerte en casa aún bosteza: buena mañana para ordenar recibos viejos; la suerte llega tras el orden.",
+    "fr": "Levé tôt, la chance à la maison bâille encore : bon matin pour trier les vieux tickets ; la chance vient après l'ordre."
+   },
+   "action": {
+    "tr": "Cüzdandaki eski fişleri ayıkla",
+    "en": "Clear old receipts out of your wallet",
+    "ja": "財布の古いレシートを出す",
+    "de": "Räum alte Kassenzettel aus dem Geldbeutel",
+    "es": "Saca los recibos viejos de la cartera",
+    "fr": "Vide les vieux tickets de ton portefeuille"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve akşam bir rafı boşalt; boş yer, yeni şansa yer açar.",
+    "en": "Tie your fortune and clear one shelf this evening — empty space makes room for new luck.",
+    "ja": "おみくじを結んで、夕方に棚をひとつ空けよう。空いた場所に新しい運が来るにゃ。",
+    "de": "Bind dein Los an und räum heute Abend ein Regal frei – Platz schafft Raum für neues Glück.",
+    "es": "Ata tu fortuna y vacía un estante esta tarde: el hueco libre deja sitio a la suerte.",
+    "fr": "Noue ta fortune et libère une étagère ce soir : la place vide accueille la chance nouvelle."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_12",
+   "degree": "suekichi",
+   "topic": "luck",
+   "ctx": "sunny",
+   "color": "gray",
+   "item": "headphones",
+   "time": "10:00–11:00",
+   "text": {
+    "tr": "Güneş var ama şansın biraz gecikmeli; kulaklığını tak, sevdiğin bir şarkıyla yürü, şans adımlarına yetişir.",
+    "en": "The sun is out but your luck is running late — put on headphones, walk to a favourite song and let luck catch up.",
+    "ja": "晴れでも運は少し遅刻中にゃ。ヘッドホンで好きな曲を聴きながら歩けば、運が追いつく。",
+    "de": "Die Sonne scheint, doch dein Glück verspätet sich – setz Kopfhörer auf, geh zu deinem Lieblingslied, das Glück holt auf.",
+    "es": "Hace sol, pero tu suerte llega con retraso: ponte los auriculares y camina con tu canción favorita; ya te alcanzará.",
+    "fr": "Il fait soleil mais ta chance est en retard : mets ton casque, marche sur ta chanson préférée, elle te rattrapera."
+   },
+   "action": {
+    "tr": "Sevdiğin bir şarkıyla kısa bir yürüyüş yap",
+    "en": "Take a short walk with a favourite song",
+    "ja": "好きな曲で短い散歩",
+    "de": "Mach einen kurzen Gang mit deinem Lieblingslied",
+    "es": "Da un paseo corto con tu canción favorita",
+    "fr": "Fais une courte marche avec ta chanson préférée"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve yarın sabah aynı şarkıyla güne başla; şans ritmi tanır.",
+    "en": "Tie your fortune and start tomorrow with the same song — luck knows the rhythm.",
+    "ja": "おみくじを結んで、明日の朝も同じ曲でスタート。運はリズムを覚えてるにゃ。",
+    "de": "Bind dein Los an und beginn morgen mit demselben Lied – das Glück kennt den Takt.",
+    "es": "Ata tu fortuna y empieza mañana con la misma canción: la suerte reconoce el ritmo.",
+    "fr": "Noue ta fortune et commence demain avec la même chanson : la chance connaît le rythme."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_13",
+   "degree": "shokichi",
+   "topic": "home",
+   "ctx": "streak",
+   "color": "red",
+   "item": "notebook",
+   "time": "07:00–08:00",
+   "text": {
+    "tr": "{streak} gündür geliyorsun, ev şansın usul usul büyüyor; kırmızı defterine evde sevdiğin üç köşeyi yaz.",
+    "en": "{streak} days in a row — your home luck grows quietly; list three corners you love at home in a red notebook.",
+    "ja": "{streak}日連続、家の運がそっと育ってるにゃ。赤いノートに家の好きな場所を三つ書いて。",
+    "de": "{streak} Tage am Stück – dein Glück zu Hause wächst leise; schreib drei Lieblingsecken in ein rotes Heft.",
+    "es": "{streak} días seguidos: tu suerte en casa crece en silencio; anota en un cuaderno rojo tres rincones que te gustan.",
+    "fr": "{streak} jours d'affilée : ta chance à la maison grandit doucement ; note trois coins préférés dans un carnet rouge."
+   },
+   "action": {
+    "tr": "Evde bir köşeye küçük bir süs ekle",
+    "en": "Add one small decoration to a corner at home",
+    "ja": "家の一角に小さな飾りを足す",
+    "de": "Stell eine kleine Deko in eine Ecke",
+    "es": "Añade un pequeño adorno a un rincón de casa",
+    "fr": "Ajoute une petite déco dans un coin"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_14",
+   "degree": "suekichi",
+   "topic": "money",
+   "ctx": "streak",
+   "color": "green",
+   "item": "bottle",
+   "time": "14:00–15:00",
+   "text": {
+    "tr": "{streak} gündür buradasın; para şansı yavaş ama geliyor, bugün su şişeni doldur, dışarıdan içecek alma.",
+    "en": "{streak} days here — money luck is slow but coming; fill your water bottle today instead of buying drinks out.",
+    "ja": "{streak}日目、金運はゆっくりでも近づいてるにゃ。今日は水筒を持って、飲み物は買わずに。",
+    "de": "{streak} Tage hier – das Geldglück kommt langsam; füll heute deine Flasche, statt unterwegs Getränke zu kaufen.",
+    "es": "{streak} días aquí: la suerte con el dinero llega despacio; llena hoy tu botella en vez de comprar bebidas fuera.",
+    "fr": "{streak} jours ici : la chance d'argent arrive lentement ; remplis ta gourde au lieu d'acheter des boissons."
+   },
+   "action": {
+    "tr": "Bugün yanına dolu bir su şişesi al",
+    "en": "Carry a full water bottle with you today",
+    "ja": "今日は水筒を持ち歩く",
+    "de": "Nimm heute eine volle Wasserflasche mit",
+    "es": "Lleva hoy una botella de agua llena",
+    "fr": "Emporte une gourde pleine aujourd'hui"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve biriktirdiğin içecek parasını bir kavanoza koy; serin sürdükçe kavanoz dolar.",
+    "en": "Tie your fortune and put the drink money you saved in a jar — it grows with your streak.",
+    "ja": "おみくじを結んで、浮いた飲み物代を瓶へ。続けるほど瓶もふくらむにゃ。",
+    "de": "Bind dein Los an und leg das gesparte Getränkegeld in ein Glas – mit jeder Serie wächst es.",
+    "es": "Ata tu fortuna y guarda en un frasco lo ahorrado en bebidas: crece con tu racha.",
+    "fr": "Noue ta fortune et mets l'argent des boissons évitées dans un bocal : il grossit avec ta série."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_15",
+   "degree": "shokichi",
+   "topic": "luck",
+   "ctx": "sunny",
+   "color": "brown",
+   "item": "notebook",
+   "time": "08:00–09:00",
+   "text": {
+    "tr": "Güneşli bir gün, küçük bir şans; kahverengi defterine bugün gülümseten üç şeyi yaz, şans onları sever.",
+    "en": "A sunny day with a small blessing — note three things that made you smile in a brown notebook; luck loves them.",
+    "ja": "晴れの日の小さな幸運にゃ。茶色のノートに今日笑ったことを三つ書いて。運はそれが好き。",
+    "de": "Ein sonniger Tag mit kleinem Glück – notier drei Dinge, die dich heute lächeln ließen; das Glück mag sie.",
+    "es": "Día soleado con una pequeña suerte: anota tres cosas que hoy te hicieron sonreír; a la suerte le encantan.",
+    "fr": "Journée ensoleillée, petite chance : note trois choses qui t'ont fait sourire aujourd'hui ; la chance les adore."
+   },
+   "action": {
+    "tr": "Bugün seni gülümseten üç şeyi yaz",
+    "en": "Note three things that made you smile today",
+    "ja": "今日笑ったことを三つ書く",
+    "de": "Schreib drei Dinge auf, die dich heute freuten",
+    "es": "Apunta tres cosas que hoy te hicieron sonreír",
+    "fr": "Note trois sourires de ta journée"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_16",
+   "degree": "kyo",
+   "topic": "work",
+   "ctx": "butsumetsu",
+   "color": "orange",
+   "item": "honey",
+   "time": "17:00–18:00",
+   "text": {
+    "tr": "Butsumetsu ve iş şansı biraz yorgun; yeni bir şeye başlama, bir kaşık bal ve sakin bir mola günü kurtarır.",
+    "en": "Butsumetsu, and work luck is a bit tired — don't start anything new; a spoon of honey and a quiet break save the day.",
+    "ja": "仏滅で仕事運はお疲れ気味にゃ。新しいことは始めず、はちみつひとさじと静かな休憩を。",
+    "de": "Butsumetsu, und das Arbeitsglück ist müde – fang nichts Neues an; ein Löffel Honig und eine stille Pause retten den Tag.",
+    "es": "Butsumetsu y la suerte en el trabajo está cansada: no empieces nada nuevo; una cucharada de miel y una pausa salvan el día.",
+    "fr": "Butsumetsu, la chance au travail est fatiguée : ne commence rien de neuf ; une cuillère de miel et une pause sauvent la journée."
+   },
+   "action": {
+    "tr": "Bugün yeni iş yerine yarım kalanı bitir",
+    "en": "Finish something half-done instead of starting new",
+    "ja": "新しいことより途中のものを仕上げる",
+    "de": "Mach Halbfertiges fertig statt Neues anzufangen",
+    "es": "Termina algo pendiente en vez de empezar algo nuevo",
+    "fr": "Termine une tâche en cours plutôt que d'en lancer une"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve yeni fikrini bir kâğıda yazıp sakla; daha şanslı bir gün onu bekliyor.",
+    "en": "Tie your fortune and keep your new idea on paper for now — a luckier day is waiting for it.",
+    "ja": "おみくじを結んで、新しいアイデアは紙にしまっておこう。もっといい日が待ってるにゃ。",
+    "de": "Bind dein Los an und heb die neue Idee auf Papier auf – ein glücklicherer Tag wartet auf sie.",
+    "es": "Ata tu fortuna y guarda tu nueva idea en un papel: la espera un día con más suerte.",
+    "fr": "Noue ta fortune et garde ta nouvelle idée sur papier : un jour plus chanceux l'attend."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_17",
+   "degree": "shokichi",
+   "topic": "friends",
+   "ctx": "butsumetsu",
+   "color": "green",
+   "item": "socks",
+   "time": "14:00–15:00",
+   "text": {
+    "tr": "Butsumetsu sessiz bir gün; dostluk şansı küçük ama sıcak; bir arkadaşını komik bir anınla güldür.",
+    "en": "Butsumetsu is a quiet day — friendship luck is small but warm; make a friend laugh with a silly little story.",
+    "ja": "仏滅は静かな日。友情運は小さくてもあったかいにゃ。ちょっと笑える話で友だちを笑わせて。",
+    "de": "Butsumetsu ist ein stiller Tag – das Freundesglück ist klein, aber warm; bring jemanden mit einer albernen Geschichte zum Lachen.",
+    "es": "Butsumetsu es un día tranquilo: la suerte con amigos es pequeña pero cálida; haz reír a alguien con una anécdota tonta.",
+    "fr": "Butsumetsu est un jour calme : petite chance amicale mais chaleureuse ; fais rire un ami avec une anecdote idiote."
+   },
+   "action": {
+    "tr": "Bir arkadaşına komik bir anını anlat",
+    "en": "Tell a friend a funny little story",
+    "ja": "友だちにちょっと笑える話をする",
+    "de": "Erzähl jemandem eine lustige kleine Geschichte",
+    "es": "Cuéntale a un amigo una anécdota divertida",
+    "fr": "Raconte une petite histoire drôle à un ami"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_18",
+   "degree": "kyo",
+   "topic": "health",
+   "ctx": "any",
+   "color": "gray",
+   "item": "pen",
+   "time": "12:00–13:00",
+   "text": {
+    "tr": "Bugün beden biraz yorgun; ekran başında saatleri unutma, kalemle bir mola saati yaz ve ona uy.",
+    "en": "Your body is a little tired today — don't lose hours at the screen; jot down a break time with a pen and keep it.",
+    "ja": "今日は体が少しお疲れにゃ。画面の前で時間を忘れないで、休憩時間をペンで書いて守ろう。",
+    "de": "Dein Körper ist heute etwas müde – verlier dich nicht am Bildschirm; schreib eine Pausenzeit auf und halte sie ein.",
+    "es": "Hoy tu cuerpo está algo cansado: no pierdas horas frente a la pantalla; apunta una hora de descanso y cúmplela.",
+    "fr": "Ton corps est un peu fatigué : ne te perds pas devant l'écran ; note une heure de pause au stylo et respecte-la."
+   },
+   "action": {
+    "tr": "Her saat başı gözlerini ekrandan ayır",
+    "en": "Look away from the screen once an hour",
+    "ja": "一時間ごとに画面から目を離す",
+    "de": "Schau einmal pro Stunde vom Bildschirm weg",
+    "es": "Aparta la vista de la pantalla cada hora",
+    "fr": "Quitte l'écran des yeux chaque heure"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve bu akşam ekranları bir saat erken kapat; beden dinlenince şans döner.",
+    "en": "Tie your fortune and switch screens off an hour early — rest brings luck back.",
+    "ja": "おみくじを結んで、今夜は画面を一時間早くオフに。体が休めば運は戻るにゃ。",
+    "de": "Bind dein Los an und mach die Bildschirme eine Stunde früher aus – Ruhe bringt Glück.",
+    "es": "Ata tu fortuna y apaga las pantallas una hora antes: el descanso trae la suerte.",
+    "fr": "Noue ta fortune et éteins les écrans une heure plus tôt : le repos ramène la chance."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_19",
+   "degree": "kichi",
+   "topic": "love",
+   "ctx": "cloudy",
+   "color": "white",
+   "item": "flower",
+   "time": "10:00–11:00",
+   "text": {
+    "tr": "Bulutlu havada aşk şansı yumuşacık; beyaz bir çiçek ya da çiçek fotoğrafı gönder, gri gün renklensin.",
+    "en": "Cloudy skies, soft love luck — send a white flower or even a photo of one and the grey day gets colour.",
+    "ja": "くもりの日の恋愛運はふんわりにゃ。白い花か、その写真を送れば灰色の日に色がつく。",
+    "de": "Bewölkt, aber weiches Liebesglück – schick eine weiße Blume oder ein Foto davon, und der graue Tag bekommt Farbe.",
+    "es": "Cielo nublado, suerte en el amor suave: envía una flor blanca o una foto de una, y el día gris se colorea.",
+    "fr": "Ciel gris, chance amoureuse toute douce : envoie une fleur blanche, ou sa photo, et la journée prend des couleurs."
+   },
+   "action": {
+    "tr": "Sevdiğinle akşam için küçük bir plan yap",
+    "en": "Make a small evening plan with your dear one",
+    "ja": "大切な人と夜の小さな予定を",
+    "de": "Plan mit deinem Schatz einen kleinen Abend",
+    "es": "Haz un pequeño plan de tarde con tu persona querida",
+    "fr": "Prévois une petite soirée avec ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_20",
+   "degree": "shokichi",
+   "topic": "work",
+   "ctx": "cloudy",
+   "color": "pink",
+   "item": "bottle",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Bulutlu bir iş günü, küçük bir şans; masana su şişeni koy ve her yudumda bir küçük işi bitir.",
+    "en": "A cloudy workday with a small blessing — put a water bottle on your desk and finish one small task with every sip.",
+    "ja": "くもりの仕事日に小さな幸運にゃ。机に水筒を置いて、ひと口ごとに小さな仕事をひとつ。",
+    "de": "Ein trüber Arbeitstag mit kleinem Glück – stell eine Flasche Wasser auf den Tisch und erledige pro Schluck eine Kleinigkeit.",
+    "es": "Día de trabajo nublado con pequeña suerte: pon una botella de agua en la mesa y termina una tarea por cada sorbo.",
+    "fr": "Journée de travail grise, petite chance : pose une bouteille d'eau sur ton bureau et boucle une petite tâche à chaque gorgée."
+   },
+   "action": {
+    "tr": "Bugün üç küçük işi peş peşe bitir",
+    "en": "Knock out three small tasks in a row",
+    "ja": "小さな仕事を三つ続けて片付ける",
+    "de": "Erledige drei kleine Aufgaben hintereinander",
+    "es": "Termina tres tareas pequeñas seguidas",
+    "fr": "Boucle trois petites tâches d'affilée"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_21",
+   "degree": "suekichi",
+   "topic": "health",
+   "ctx": "late",
+   "color": "orange",
+   "item": "photo",
+   "time": "07:00–08:00",
+   "text": {
+    "tr": "Geç geldin, beden şansı da yorgun; eski bir tatil fotoğrafına bak, nefesini yavaşlat ve erken yat.",
+    "en": "You came late and your body's luck is tired — look at an old holiday photo, slow your breathing and turn in early.",
+    "ja": "遅めの来訪で体の運もお疲れにゃ。昔の旅行写真を見て、ゆっくり息をして早めに寝よう。",
+    "de": "Spät gekommen, und dein Körperglück ist müde – sieh dir ein altes Urlaubsfoto an, atme langsam und geh früh schlafen.",
+    "es": "Llegaste tarde y la suerte de tu cuerpo está cansada: mira una foto de unas vacaciones, respira despacio y acuéstate pronto.",
+    "fr": "Tu arrives tard, la chance de ton corps est fatiguée : regarde une vieille photo de vacances, respire lentement, couche-toi tôt."
+   },
+   "action": {
+    "tr": "Bu gece ışıkları yarım saat erken kıs",
+    "en": "Dim the lights half an hour early tonight",
+    "ja": "今夜は30分早く明かりを落とす",
+    "de": "Dimm heute Abend das Licht eine halbe Stunde früher",
+    "es": "Baja las luces media hora antes esta noche",
+    "fr": "Tamise les lumières une demi-heure plus tôt"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve yarın öğleden önce kısa bir yürüyüş planla; dinlenmiş beden şansı çağırır.",
+    "en": "Tie your fortune and plan a short walk before noon tomorrow — a rested body calls luck in.",
+    "ja": "おみくじを結んで、明日の昼前に短い散歩を。休んだ体が運を呼ぶにゃ。",
+    "de": "Bind dein Los an und plan morgen Vormittag einen kurzen Gang – Ruhe ruft das Glück.",
+    "es": "Ata tu fortuna y planea un paseo corto mañana por la mañana: el descanso llama a la suerte.",
+    "fr": "Noue ta fortune et prévois une courte marche demain matin : un corps reposé appelle la chance."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_22",
+   "degree": "chukichi",
+   "topic": "money",
+   "ctx": "late",
+   "color": "purple",
+   "item": "wallet",
+   "time": "18:00–19:00",
+   "text": {
+    "tr": "Geç geldin ama para şansın sağlam; cüzdanını boşalt, kartları ve fişleri düzenle, mor bir şey de şans katsın.",
+    "en": "You came late, but money luck holds — empty your wallet, sort the cards and slips, and let something purple add luck.",
+    "ja": "遅めでも金運はしっかりにゃ。財布を空にしてカードと紙を整理、紫のものが運を足す。",
+    "de": "Spät gekommen, doch das Geldglück hält – leer deinen Geldbeutel, sortier Karten und Zettel; etwas Lila bringt Glück.",
+    "es": "Llegaste tarde, pero la suerte con el dinero aguanta: vacía la cartera, ordena tarjetas y papeles; algo morado suma suerte.",
+    "fr": "Tu arrives tard, mais la chance d'argent tient : vide ton portefeuille, range cartes et papiers ; un objet violet aide."
+   },
+   "action": {
+    "tr": "Cüzdanını boşaltıp yeniden düzenle",
+    "en": "Empty your wallet and reorganise it",
+    "ja": "財布を空にして入れ直す",
+    "de": "Leer deinen Geldbeutel und ordne ihn neu",
+    "es": "Vacía la cartera y ordénala de nuevo",
+    "fr": "Vide ton portefeuille et réorganise-le"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_23",
+   "degree": "chukichi",
+   "topic": "love",
+   "ctx": "any",
+   "color": "gold",
+   "item": "tea",
+   "time": "21:00–22:00",
+   "text": {
+    "tr": "Aşk şansı orta ve tatlı; iki fincan çay demle, birini sevdiğine uzat, sohbet kendiliğinden gelir.",
+    "en": "Love luck is middle and sweet — brew two cups of tea, hand one to your dear one and let the talk come by itself.",
+    "ja": "恋愛運はほどよく甘いにゃ。お茶を二杯いれて一杯を大切な人へ。会話は自然に生まれる。",
+    "de": "Das Liebesglück ist mittel und süß – brüh zwei Tassen Tee, reich eine deinem Schatz, das Gespräch kommt von selbst.",
+    "es": "La suerte en el amor es media y dulce: prepara dos tazas de té, dale una a tu persona querida y deja fluir la charla.",
+    "fr": "Chance amoureuse moyenne et douce : prépare deux tasses de thé, tends-en une à ton cœur, la discussion viendra seule."
+   },
+   "action": {
+    "tr": "Sevdiğinle telefonsuz bir çay molası ver",
+    "en": "Have a phone-free tea break with your dear one",
+    "ja": "大切な人とスマホなしのお茶時間",
+    "de": "Mach mit deinem Schatz eine Teepause ohne Handy",
+    "es": "Toma un té sin móvil con tu persona querida",
+    "fr": "Prends un thé sans téléphone avec ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_24",
+   "degree": "kichi",
+   "topic": "friends",
+   "ctx": "ichiryu",
+   "color": "navy",
+   "item": "bottle",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Ichiryu manbai günü, iyilik çoğalıyor; bir arkadaşına su şişesi ya da küçük bir ikram götür, dostluk katlanır.",
+    "en": "Ichiryu manbai day, kindness multiplies — bring a friend a drink or a small treat and the friendship grows tenfold.",
+    "ja": "一粒万倍日は優しさが増えるにゃ。友だちに飲み物や小さな差し入れを。友情が何倍にも。",
+    "de": "Ichiryu-Manbai-Tag, Freundlichkeit vervielfacht sich – bring jemandem ein Getränk oder eine Kleinigkeit mit.",
+    "es": "Día ichiryu manbai, la amabilidad se multiplica: llévale a un amigo una bebida o un detalle y la amistad crecerá.",
+    "fr": "Jour ichiryu manbai, la gentillesse se multiplie : apporte une boisson ou une douceur à un ami, l'amitié grandit."
+   },
+   "action": {
+    "tr": "Bir arkadaşına küçük bir ikram götür",
+    "en": "Bring a friend a small treat",
+    "ja": "友だちにちょっと差し入れ",
+    "de": "Bring jemandem eine kleine Leckerei mit",
+    "es": "Llévale a un amigo un pequeño detalle",
+    "fr": "Apporte une petite douceur à un ami"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_25",
+   "degree": "chukichi",
+   "topic": "love",
+   "ctx": "early",
+   "color": "white",
+   "item": "notebook",
+   "time": "19:00–20:00",
+   "text": {
+    "tr": "Erken kalktın, aşk şansı da seninle uyandı; beyaz defterine sevdiğin için güne ait küçük bir dilek yaz.",
+    "en": "You're up early and love luck woke with you — write a small wish for your dear one's day in a white notebook.",
+    "ja": "早起きさんの恋愛運も一緒に起きたにゃ。白いノートに大切な人の今日への小さな願いを。",
+    "de": "Früh auf, und das Liebesglück ist mit dir erwacht – schreib einen kleinen Wunsch für den Tag deines Schatzes auf.",
+    "es": "Madrugaste y la suerte en el amor despertó contigo: escribe un pequeño deseo para el día de tu persona querida.",
+    "fr": "Levé tôt, la chance amoureuse s'est réveillée avec toi : écris un petit vœu pour la journée de ton cœur."
+   },
+   "action": {
+    "tr": "Sevdiğinin gününe dair bir şey sor",
+    "en": "Ask your dear one about their plans today",
+    "ja": "大切な人に今日の予定を聞く",
+    "de": "Frag deinen Schatz nach seinen Plänen heute",
+    "es": "Pregunta a tu persona querida por sus planes de hoy",
+    "fr": "Demande à ton cœur ses projets du jour"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_26",
+   "degree": "daikichi",
+   "topic": "home",
+   "ctx": "taian",
+   "color": "gray",
+   "item": "coin",
+   "time": "13:00–14:00",
+   "text": {
+    "tr": "Taian ve büyük şans bir arada! Evdeki şans tavan yaptı; parlak bir madeni parayı kapının yanına koy, misafir şans getirir.",
+    "en": "Taian with a great blessing! Home luck is sky-high — set a shiny coin by the door and every visitor brings luck in.",
+    "ja": "大安と大吉がそろった！家の運は最高にゃ。ピカピカの硬貨を玄関に置けば、来客が運を運ぶ。",
+    "de": "Taian und großes Glück zusammen! Das Glück zu Hause ist riesig – leg eine glänzende Münze an die Tür.",
+    "es": "¡Taian y gran fortuna juntos! La suerte en casa está por las nubes: pon una moneda brillante junto a la puerta.",
+    "fr": "Taian et grande chance ensemble ! La chance à la maison est au sommet : pose une pièce brillante près de la porte."
+   },
+   "action": {
+    "tr": "Bugün sevdiğin birini eve davet et",
+    "en": "Invite someone you like to your home today",
+    "ja": "今日は好きな人を家に招く",
+    "de": "Lad heute jemanden zu dir nach Hause ein",
+    "es": "Invita hoy a casa a alguien que aprecias",
+    "fr": "Invite quelqu'un que tu apprécies chez toi aujourd'hui"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_27",
+   "degree": "daikichi",
+   "topic": "work",
+   "ctx": "streak",
+   "color": "navy",
+   "item": "scarf",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "{streak} gündür buradasın ve büyük şans geldi! İşte ertelediğin o büyük adımı bugün at, lacivert atkın uğur getirsin.",
+    "en": "{streak} days here and a great blessing arrives! Take that big work step you've postponed — your navy scarf brings luck.",
+    "ja": "{streak}日目に大吉到来！先のばしの大きな仕事の一歩を今日こそ。紺のマフラーがお守りにゃ。",
+    "de": "{streak} Tage hier und großes Glück! Mach heute den großen Arbeitsschritt, den du aufgeschoben hast.",
+    "es": "¡{streak} días aquí y llega la gran fortuna! Da hoy ese gran paso en el trabajo que venías aplazando.",
+    "fr": "{streak} jours ici et voici la grande chance ! Fais aujourd'hui ce grand pas au travail que tu repoussais."
+   },
+   "action": {
+    "tr": "Büyük işin ilk adımını öğleden önce at",
+    "en": "Take the first step of a big task before noon",
+    "ja": "大仕事の一歩目を昼までに",
+    "de": "Mach den ersten Schritt einer großen Aufgabe vor Mittag",
+    "es": "Da el primer paso de una gran tarea antes del mediodía",
+    "fr": "Fais le premier pas d'un gros projet avant midi"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_28",
+   "degree": "suekichi",
+   "topic": "money",
+   "ctx": "ichiryu",
+   "color": "white",
+   "item": "notebook",
+   "time": "15:00–16:00",
+   "text": {
+    "tr": "Ichiryu manbai günü ama para şansı geç geliyor; bugün harcamak yerine beyaz defterine bir tasarruf hedefi yaz.",
+    "en": "An ichiryu manbai day, but money luck comes late — instead of spending, write one saving goal in a white notebook.",
+    "ja": "一粒万倍日でも金運は遅れて来るにゃ。今日は使うより、白いノートに貯金の目標をひとつ。",
+    "de": "Ein Ichiryu-Manbai-Tag, doch das Geldglück kommt spät – schreib statt zu kaufen ein Sparziel in ein weißes Heft.",
+    "es": "Día ichiryu manbai, pero la suerte con el dinero llega tarde: en vez de gastar, anota una meta de ahorro.",
+    "fr": "Jour ichiryu manbai, mais la chance d'argent arrive tard : au lieu de dépenser, note un objectif d'épargne."
+   },
+   "action": {
+    "tr": "Küçük bir tasarruf hedefi yaz",
+    "en": "Write down one small saving goal",
+    "ja": "小さな貯金目標を書く",
+    "de": "Schreib ein kleines Sparziel auf",
+    "es": "Apunta una pequeña meta de ahorro",
+    "fr": "Note un petit objectif d'épargne"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve hedefin için bugün küçük bir miktar ayır; bu gün tohumu bin kat büyütür.",
+    "en": "Tie your fortune and set aside a little for that goal — today every seed multiplies.",
+    "ja": "おみくじを結んで、目標に少しだけ取り分けよう。今日まいた種は万倍に育つにゃ。",
+    "de": "Bind dein Los an und leg heute etwas für das Ziel zurück – jede Saat wächst heute.",
+    "es": "Ata tu fortuna y aparta hoy algo para esa meta: hoy cada semilla se multiplica.",
+    "fr": "Noue ta fortune et mets un peu de côté pour cet objectif : chaque graine se multiplie."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_29",
+   "degree": "chukichi",
+   "topic": "love",
+   "ctx": "streak",
+   "color": "white",
+   "item": "pen",
+   "time": "17:00–18:00",
+   "text": {
+    "tr": "{streak} gündür geliyorsun, aşk şansın düzenli büyüyor; bir kalem al ve sevdiğine el yazısıyla kısa bir not bırak.",
+    "en": "{streak} days in a row and love luck grows steadily — pick up a pen and leave your dear one a short handwritten note.",
+    "ja": "{streak}日連続で恋愛運がすくすくにゃ。ペンを取って大切な人に手書きの短いメモを。",
+    "de": "{streak} Tage am Stück, das Liebesglück wächst stetig – nimm einen Stift und hinterlass deinem Schatz eine Notiz.",
+    "es": "{streak} días seguidos y tu suerte en el amor crece: toma un bolígrafo y déjale una nota escrita a mano.",
+    "fr": "{streak} jours d'affilée, ta chance amoureuse grandit : prends un stylo et laisse un petit mot manuscrit à ton cœur."
+   },
+   "action": {
+    "tr": "Sevdiğinin cebine ya da çantasına bir not sakla",
+    "en": "Hide a little note in your dear one's bag",
+    "ja": "大切な人のかばんにメモを忍ばせる",
+    "de": "Steck deinem Schatz einen Zettel in die Tasche",
+    "es": "Esconde una notita en el bolso de tu persona querida",
+    "fr": "Glisse un petit mot dans le sac de ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_30",
+   "degree": "daikichi",
+   "topic": "work",
+   "ctx": "any",
+   "color": "navy",
+   "item": "pen",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Büyük şans iş masanda! Bugün fikirlerin parlak; kalemini al, aklındaki en cesur planı bir sayfaya dök.",
+    "en": "A great blessing on your desk! Your ideas shine today — grab a pen and pour your boldest plan onto one page.",
+    "ja": "仕事机に大吉にゃ！今日はひらめきが光る。ペンを取っていちばん大胆な計画を一枚に。",
+    "de": "Großes Glück am Schreibtisch! Deine Ideen leuchten heute – nimm einen Stift und bring deinen kühnsten Plan auf eine Seite.",
+    "es": "¡Gran fortuna en tu escritorio! Tus ideas brillan hoy: toma un bolígrafo y vuelca en una página tu plan más audaz.",
+    "fr": "Grande chance sur ton bureau ! Tes idées brillent : prends un stylo et couche ton plan le plus audacieux sur une page."
+   },
+   "action": {
+    "tr": "En cesur iş fikrini bir sayfaya yaz",
+    "en": "Put your boldest work idea on one page",
+    "ja": "いちばん大胆な案を一枚に",
+    "de": "Bring deine kühnste Idee auf eine Seite",
+    "es": "Escribe en una página tu idea más audaz",
+    "fr": "Couche ton idée la plus audacieuse sur une page"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_31",
+   "degree": "daikichi",
+   "topic": "home",
+   "ctx": "sunny",
+   "color": "pink",
+   "item": "cup",
+   "time": "19:00–20:00",
+   "text": {
+    "tr": "Güneş ve büyük şans evinde! Perdeleri sonuna kadar aç, en sevdiğin fincanla balkonda ya da pencerede bir kahve iç.",
+    "en": "Sun and a great blessing at home! Throw the curtains wide and enjoy a drink by the window in your favourite cup.",
+    "ja": "晴れて家に大吉にゃ！カーテンを全開にして、お気に入りのカップで窓辺の一杯を。",
+    "de": "Sonne und großes Glück zu Hause! Zieh die Vorhänge ganz auf und genieß am Fenster etwas aus deiner Lieblingstasse.",
+    "es": "¡Sol y gran fortuna en casa! Abre del todo las cortinas y disfruta junto a la ventana en tu taza favorita.",
+    "fr": "Soleil et grande chance à la maison ! Ouvre grand les rideaux et savoure une boisson à la fenêtre dans ta tasse préférée."
+   },
+   "action": {
+    "tr": "Perdeleri aç, evi güneşle doldur",
+    "en": "Open the curtains and let the sun fill home",
+    "ja": "カーテンを開けて日差しを入れる",
+    "de": "Zieh die Vorhänge auf und lass die Sonne rein",
+    "es": "Abre las cortinas y deja entrar el sol",
+    "fr": "Ouvre les rideaux et laisse entrer le soleil"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_32",
+   "degree": "shokichi",
+   "topic": "friends",
+   "ctx": "ichiryu",
+   "color": "brown",
+   "item": "notebook",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Ichiryu manbai günü, küçük dostluk tohumları büyür; kahverengi defterine bir arkadaşının doğum gününü not et.",
+    "en": "On an ichiryu manbai day small friendship seeds grow — jot a friend's birthday in a brown notebook.",
+    "ja": "一粒万倍日は友情の小さな種が育つにゃ。茶色のノートに友だちの誕生日をメモしよう。",
+    "de": "An einem Ichiryu-Manbai-Tag wachsen kleine Freundschaftssamen – notier den Geburtstag eines Freundes.",
+    "es": "En un día ichiryu manbai crecen las pequeñas semillas de amistad: apunta el cumpleaños de un amigo.",
+    "fr": "Un jour ichiryu manbai, les petites graines d'amitié poussent : note l'anniversaire d'un ami dans un carnet."
+   },
+   "action": {
+    "tr": "Bir arkadaşının doğum gününü takvime ekle",
+    "en": "Add a friend's birthday to your calendar",
+    "ja": "友だちの誕生日をカレンダーに",
+    "de": "Trag den Geburtstag eines Freundes ein",
+    "es": "Apunta en el calendario el cumpleaños de un amigo",
+    "fr": "Ajoute l'anniversaire d'un ami à ton agenda"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_33",
+   "degree": "chukichi",
+   "topic": "health",
+   "ctx": "ichiryu",
+   "color": "green",
+   "item": "socks",
+   "time": "14:00–15:00",
+   "text": {
+    "tr": "Ichiryu manbai günü iyi alışkanlıklar katlanır; yeşil çoraplarını giy ve bugün yeni bir esneme hareketi dene.",
+    "en": "On an ichiryu manbai day good habits multiply — pull on green socks and try one new stretch today.",
+    "ja": "一粒万倍日はいい習慣が増えるにゃ。緑の靴下をはいて、新しいストレッチをひとつ。",
+    "de": "An einem Ichiryu-Manbai-Tag vervielfachen sich gute Gewohnheiten – zieh grüne Socken an und probier eine neue Dehnung.",
+    "es": "En un día ichiryu manbai los buenos hábitos se multiplican: ponte calcetines verdes y prueba un estiramiento nuevo.",
+    "fr": "Un jour ichiryu manbai, les bonnes habitudes se multiplient : enfile des chaussettes vertes et essaie un nouvel étirement."
+   },
+   "action": {
+    "tr": "Bugün yeni bir esneme hareketi dene",
+    "en": "Try one new stretch today",
+    "ja": "新しいストレッチを試す",
+    "de": "Probier heute eine neue Dehnübung",
+    "es": "Prueba hoy un estiramiento nuevo",
+    "fr": "Essaie un nouvel étirement aujourd'hui"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_34",
+   "degree": "daikichi",
+   "topic": "luck",
+   "ctx": "cloudy",
+   "color": "yellow",
+   "item": "keychain",
+   "time": "20:00–21:00",
+   "text": {
+    "tr": "Bulutlara aldırma, büyük şans tepende! Sarı anahtarlığın bugün uğurun; cesur bir 'evet' de, gün sana gülecek.",
+    "en": "Never mind the clouds, a great blessing is overhead! A yellow keychain is your charm — say one brave 'yes' today.",
+    "ja": "雲なんて気にしないで、大吉が頭上に！黄色のキーホルダーがお守り。今日は勇気の「はい」を。",
+    "de": "Vergiss die Wolken, großes Glück schwebt über dir! Ein gelber Anhänger ist dein Glücksbringer – sag heute ein mutiges Ja.",
+    "es": "¡Olvida las nubes, la gran fortuna está sobre ti! Un llavero amarillo es tu amuleto: di hoy un «sí» valiente.",
+    "fr": "Oublie les nuages, la grande chance plane sur toi ! Un porte-clés jaune est ton porte-bonheur : dis un « oui » courageux."
+   },
+   "action": {
+    "tr": "Bugün bir davete ya da fırsata 'evet' de",
+    "en": "Say yes to one invitation or chance today",
+    "ja": "今日は誘いやチャンスに「はい」",
+    "de": "Sag heute Ja zu einer Einladung oder Chance",
+    "es": "Di que sí hoy a una invitación u oportunidad",
+    "fr": "Dis oui aujourd'hui à une invitation"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_35",
+   "degree": "shokichi",
+   "topic": "luck",
+   "ctx": "snow",
+   "color": "green",
+   "item": "scarf",
+   "time": "21:00–22:00",
+   "text": {
+    "tr": "Kar sessizce yağıyor, küçük bir şans da onunla; yeşil atkını sar, pencereden kar tanelerini izle ve bir dilek tut.",
+    "en": "Snow falls quietly and a small blessing with it — wrap up in a green scarf, watch the flakes and make a wish.",
+    "ja": "雪が静かに降って小さな幸運も一緒にゃ。緑のマフラーを巻いて雪を眺め、願いごとをひとつ。",
+    "de": "Leise fällt Schnee und mit ihm ein kleines Glück – wickel dich in einen grünen Schal, sieh den Flocken zu und wünsch dir was.",
+    "es": "La nieve cae en silencio y trae una pequeña suerte: abrígate con una bufanda verde, mira los copos y pide un deseo.",
+    "fr": "La neige tombe doucement, une petite chance avec elle : enroule-toi dans une écharpe verte, regarde les flocons, fais un vœu."
+   },
+   "action": {
+    "tr": "Pencereden bir dakika karı izle",
+    "en": "Watch the snow for one quiet minute",
+    "ja": "一分だけ窓から雪を眺める",
+    "de": "Schau eine stille Minute dem Schnee zu",
+    "es": "Mira la nieve un minuto en silencio",
+    "fr": "Regarde la neige une minute en silence"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_36",
+   "degree": "kyo",
+   "topic": "home",
+   "ctx": "streak",
+   "color": "navy",
+   "item": "scarf",
+   "time": "22:00–23:00",
+   "text": {
+    "tr": "{streak} gündür buradasın ama evde bugün hava biraz ağır; büyük temizliğe girişme, sadece atkıları ve montları as.",
+    "en": "{streak} days here, but the mood at home is a bit heavy today — skip big cleaning, just hang up scarves and coats.",
+    "ja": "{streak}日目、でも今日は家の空気が少し重いにゃ。大掃除はやめて、マフラーと上着をかけるだけで。",
+    "de": "{streak} Tage hier, doch zu Hause ist die Stimmung heute schwer – kein Großputz, häng nur Schals und Jacken auf.",
+    "es": "{streak} días aquí, pero hoy el ambiente en casa pesa un poco: nada de limpieza a fondo, solo cuelga bufandas y abrigos.",
+    "fr": "{streak} jours ici, mais l'ambiance à la maison est lourde : pas de grand ménage, accroche juste écharpes et manteaux."
+   },
+   "action": {
+    "tr": "Evde sadece tek bir küçük iş yap",
+    "en": "Do just one small job at home",
+    "ja": "家のことは小さくひとつだけ",
+    "de": "Erledige zu Hause nur eine kleine Sache",
+    "es": "Haz solo una tarea pequeña en casa",
+    "fr": "Fais une seule petite chose à la maison"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve bu akşam evde sevdiğin bir kokuyu yay; hafif hava şansı geri çağırır.",
+    "en": "Tie your fortune and fill the house with a scent you love — light air calls luck back.",
+    "ja": "おみくじを結んで、今夜は好きな香りで部屋を満たそう。軽い空気が運を呼び戻すにゃ。",
+    "de": "Bind dein Los an und füll das Haus mit einem Lieblingsduft – leichte Luft ruft das Glück.",
+    "es": "Ata tu fortuna y llena la casa de un aroma que te guste: el aire ligero llama a la suerte.",
+    "fr": "Noue ta fortune et parfume la maison d'une odeur aimée : un air léger rappelle la chance."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_37",
+   "degree": "chukichi",
+   "topic": "luck",
+   "ctx": "rain",
+   "color": "purple",
+   "item": "notebook",
+   "time": "07:00–08:00",
+   "text": {
+    "tr": "Yağmur damlaları şansını sulayan su gibi; mor defterine bu ay denemek istediğin bir şeyi yaz, filizlensin.",
+    "en": "Raindrops water your luck like a garden — write one thing you want to try this month in a purple notebook.",
+    "ja": "雨粒は運を育てる水にゃ。紫のノートに今月やってみたいことをひとつ書いて芽を出そう。",
+    "de": "Regentropfen gießen dein Glück wie einen Garten – schreib eine Sache, die du diesen Monat probieren willst, ins lila Heft.",
+    "es": "Las gotas de lluvia riegan tu suerte como un jardín: escribe algo que quieras probar este mes en un cuaderno morado.",
+    "fr": "Les gouttes de pluie arrosent ta chance comme un jardin : écris une chose à tenter ce mois-ci dans un carnet violet."
+   },
+   "action": {
+    "tr": "Bu ay denemek istediğin bir şeyi yaz",
+    "en": "Write one thing to try this month",
+    "ja": "今月試したいことを一つ書く",
+    "de": "Schreib auf, was du diesen Monat probieren willst",
+    "es": "Apunta algo que quieras probar este mes",
+    "fr": "Note une chose à essayer ce mois-ci"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_38",
+   "degree": "kyo",
+   "topic": "luck",
+   "ctx": "late",
+   "color": "green",
+   "item": "photo",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Geç saatte şans biraz uykulu; bu gece büyük kararlar verme, yeşil çerçeveli bir fotoğrafa bakıp sakinleş.",
+    "en": "Luck is sleepy at this late hour — make no big decisions tonight; look at a calm photo and settle down.",
+    "ja": "遅い時間で運はおねむにゃ。今夜は大きな決断をせず、落ち着く写真を見てひと息。",
+    "de": "So spät ist das Glück schläfrig – triff heute Nacht keine großen Entscheidungen; sieh ein ruhiges Foto an und komm runter.",
+    "es": "A esta hora la suerte tiene sueño: no tomes grandes decisiones esta noche; mira una foto tranquila y relájate.",
+    "fr": "À cette heure la chance somnole : pas de grande décision ce soir ; regarde une photo apaisante et pose-toi."
+   },
+   "action": {
+    "tr": "Önemli bir kararı sabaha bırak",
+    "en": "Leave one big decision for the morning",
+    "ja": "大きな決断は朝に回す",
+    "de": "Heb eine große Entscheidung für morgen auf",
+    "es": "Deja una gran decisión para la mañana",
+    "fr": "Garde une grande décision pour demain matin"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve sabah ilk iş pencereyi açıp derin nefes al; yeni gün şansı tazeler.",
+    "en": "Tie your fortune and open a window first thing tomorrow — a new day refreshes luck.",
+    "ja": "おみくじを結んで、明日の朝一番に窓を開けて深呼吸。新しい日が運を新しくするにゃ。",
+    "de": "Bind dein Los an und öffne morgen früh das Fenster – ein neuer Tag erfrischt das Glück.",
+    "es": "Ata tu fortuna y abre la ventana mañana temprano: el nuevo día renueva la suerte.",
+    "fr": "Noue ta fortune et ouvre la fenêtre demain au réveil : un jour neuf rafraîchit la chance."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_39",
+   "degree": "kichi",
+   "topic": "work",
+   "ctx": "sunny",
+   "color": "yellow",
+   "item": "photo",
+   "time": "17:00–18:00",
+   "text": {
+    "tr": "Güneşli bir iş günü ve iyi şans; ekibinle ya da kendinle küçük bir başarıyı kutla, bir fotoğrafla anı sakla.",
+    "en": "A sunny workday with good luck — celebrate one small win with your team or yourself, and keep a photo of the moment.",
+    "ja": "晴れの仕事日に吉にゃ。小さな成功をチームか自分と祝って、写真で残しておこう。",
+    "de": "Ein sonniger Arbeitstag mit Glück – feier einen kleinen Erfolg mit dem Team oder dir selbst und halt ihn auf einem Foto fest.",
+    "es": "Un día de trabajo soleado y con suerte: celebra un pequeño logro con tu equipo o contigo y guarda una foto.",
+    "fr": "Journée de travail ensoleillée et chanceuse : fête une petite réussite avec l'équipe ou toi-même, garde une photo du moment."
+   },
+   "action": {
+    "tr": "Bugünkü küçük bir başarını kutla",
+    "en": "Celebrate one small win from today",
+    "ja": "今日の小さな成功を祝う",
+    "de": "Feier einen kleinen Erfolg von heute",
+    "es": "Celebra un pequeño logro de hoy",
+    "fr": "Fête une petite réussite du jour"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_40",
+   "degree": "kyo",
+   "topic": "health",
+   "ctx": "rain",
+   "color": "pink",
+   "item": "pen",
+   "time": "10:00–11:00",
+   "text": {
+    "tr": "Yağmurlu gün, beden biraz ağır; zorlama, sıcak bir duş al ve kalemle yarın için hafif bir plan yaz.",
+    "en": "A rainy day and a heavy body — don't push it; take a warm shower and pencil in a light plan for tomorrow.",
+    "ja": "雨の日で体が重めにゃ。無理せず温かいシャワーを浴びて、明日は軽めの予定をペンで書こう。",
+    "de": "Ein Regentag, der Körper ist schwer – übertreib nicht; nimm eine warme Dusche und plan den morgigen Tag leicht.",
+    "es": "Día de lluvia y el cuerpo pesado: no te fuerces; date una ducha caliente y apunta un plan ligero para mañana.",
+    "fr": "Jour de pluie, corps lourd : ne force pas ; prends une douche chaude et note un programme léger pour demain."
+   },
+   "action": {
+    "tr": "Bugün kendine sıcak bir duş molası ver",
+    "en": "Give yourself a warm shower break today",
+    "ja": "今日は温かいシャワーでひと休み",
+    "de": "Gönn dir heute eine warme Dusche",
+    "es": "Regálate hoy una ducha caliente",
+    "fr": "Offre-toi une douche chaude aujourd'hui"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve bu gece yatağa sıcak bir yastıkla erken gir; yağmur diner, enerji döner.",
+    "en": "Tie your fortune and go to bed early with a warm pillow — rain stops, energy returns.",
+    "ja": "おみくじを結んで、今夜は温かい枕で早めに寝よう。雨はやみ、元気は戻るにゃ。",
+    "de": "Bind dein Los an und geh mit warmem Kissen früh ins Bett – die Kraft kommt zurück.",
+    "es": "Ata tu fortuna y acuéstate pronto con una almohada calentita: vuelve la energía.",
+    "fr": "Noue ta fortune et couche-toi tôt avec un oreiller chaud : l'énergie revient."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_41",
+   "degree": "chukichi",
+   "topic": "friends",
+   "ctx": "sunny",
+   "color": "red",
+   "item": "pen",
+   "time": "12:00–13:00",
+   "text": {
+    "tr": "Güneşli gün, dostluk şansı orta ama içten; kırmızı bir kalemle bir arkadaşa kartpostal yaz, eski usul mutluluk.",
+    "en": "Sunny day, warm friendship luck — write a friend a postcard with a red pen; old-fashioned happiness.",
+    "ja": "晴れの日の友情運はほどよく温かいにゃ。赤いペンで友だちに絵はがきを。昔ながらの幸せ。",
+    "de": "Sonniger Tag, herzliches Freundesglück – schreib jemandem mit rotem Stift eine Postkarte; Glück wie früher.",
+    "es": "Día soleado, suerte amistosa cálida: escribe a un amigo una postal con bolígrafo rojo; felicidad a la antigua.",
+    "fr": "Journée ensoleillée, chance amicale sincère : écris une carte postale à un ami au stylo rouge, un bonheur à l'ancienne."
+   },
+   "action": {
+    "tr": "Bir arkadaşına el yazısıyla kart yaz",
+    "en": "Write a friend a handwritten card",
+    "ja": "友だちに手書きのカードを書く",
+    "de": "Schreib jemandem eine Karte von Hand",
+    "es": "Escribe a mano una tarjeta a un amigo",
+    "fr": "Écris une carte à la main à un ami"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_42",
+   "degree": "shokichi",
+   "topic": "money",
+   "ctx": "rain",
+   "color": "blue",
+   "item": "honey",
+   "time": "17:00–18:00",
+   "text": {
+    "tr": "Yağmurlu bir gün, küçük para şansı; dışarı çıkmak yerine evde bal ve çayla keyif yap, cüzdan da dinlensin.",
+    "en": "A rainy day with a small money blessing — skip going out, enjoy tea with honey at home and let your wallet rest.",
+    "ja": "雨の日に小さな金運にゃ。出かけずに家ではちみつ紅茶を。お財布もひと休み。",
+    "de": "Ein Regentag mit kleinem Geldglück – bleib drinnen, genieß Tee mit Honig und lass den Geldbeutel ausruhen.",
+    "es": "Día de lluvia con pequeña suerte de dinero: en vez de salir, disfruta en casa de un té con miel y deja descansar la cartera.",
+    "fr": "Jour de pluie, petite chance d'argent : reste au chaud avec un thé au miel et laisse ton porte-monnaie se reposer."
+   },
+   "action": {
+    "tr": "Bugün evde yapılabilecek ücretsiz bir keyif bul",
+    "en": "Find one free little pleasure at home today",
+    "ja": "今日は家で無料の楽しみを見つける",
+    "de": "Finde heute zu Hause ein kostenloses Vergnügen",
+    "es": "Encuentra hoy en casa un pequeño placer gratis",
+    "fr": "Trouve un petit plaisir gratuit à la maison"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_43",
+   "degree": "chukichi",
+   "topic": "money",
+   "ctx": "taian",
+   "color": "blue",
+   "item": "coin",
+   "time": "19:00–20:00",
+   "text": {
+    "tr": "Taian'da para şansın sağlam; mavi bir kumbaraya ilk parayı at, küçük başlangıç büyük alışkanlığa döner.",
+    "en": "On Taian money luck is steady — drop a first coin into a blue piggy bank; a small start becomes a big habit.",
+    "ja": "大安で金運は安定にゃ。青い貯金箱に最初の一枚を。小さな始まりが大きな習慣に。",
+    "de": "An Taian ist das Geldglück beständig – wirf eine erste Münze in ein blaues Sparschwein; kleiner Anfang, große Gewohnheit.",
+    "es": "En Taian la suerte con el dinero es firme: echa una primera moneda en una hucha azul; un pequeño inicio, un gran hábito.",
+    "fr": "À Taian, la chance d'argent est stable : glisse une première pièce dans une tirelire bleue ; petit début, grande habitude."
+   },
+   "action": {
+    "tr": "Yeni bir birikim kabı başlat",
+    "en": "Start a new savings jar today",
+    "ja": "新しい貯金箱を始める",
+    "de": "Fang heute eine neue Spardose an",
+    "es": "Empieza hoy una hucha nueva",
+    "fr": "Commence une nouvelle tirelire aujourd'hui"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_44",
+   "degree": "daikichi",
+   "topic": "friends",
+   "ctx": "early",
+   "color": "yellow",
+   "item": "pillow",
+   "time": "16:00–17:00",
+   "text": {
+    "tr": "Erken kalktın ve büyük dostluk şansı seninle! Sabah ilk iş bir arkadaşına günaydın de, gün kahkahayla geçecek.",
+    "en": "Up early with a great friendship blessing! Say good morning to a friend first thing and the day fills with laughter.",
+    "ja": "早起きに友情の大吉にゃ！朝一番に友だちへ「おはよう」を。笑いいっぱいの一日に。",
+    "de": "Früh auf und großes Freundesglück! Sag gleich morgens jemandem Guten Morgen, und der Tag wird voller Lachen.",
+    "es": "¡Madrugaste con una gran suerte amistosa! Da los buenos días a un amigo nada más despertar y el día se llenará de risas.",
+    "fr": "Levé tôt avec une grande chance amicale ! Dis bonjour à un ami dès le réveil et la journée sera pleine de rires."
+   },
+   "action": {
+    "tr": "Bir arkadaşını başkalarının yanında öv",
+    "en": "Praise a friend out loud in front of others",
+    "ja": "人前で友だちをほめる",
+    "de": "Lob jemanden vor anderen",
+    "es": "Elogia a un amigo delante de otros",
+    "fr": "Fais l'éloge d'un ami devant les autres"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_45",
+   "degree": "kichi",
+   "topic": "love",
+   "ctx": "butsumetsu",
+   "color": "brown",
+   "item": "receipt",
+   "time": "07:00–08:00",
+   "text": {
+    "tr": "Butsumetsu sakin ama aşk şansı yerinde; dışarı çıkmak yerine evde birlikte yemek yapın, küçük anlar büyür.",
+    "en": "Butsumetsu is calm, but love luck is fine — cook together at home instead of going out; small moments grow.",
+    "ja": "仏滅で静かでも恋愛運はいい感じにゃ。外出より家で一緒にごはんを作ろう。小さな時間が育つ。",
+    "de": "Butsumetsu ist ruhig, doch das Liebesglück passt – kocht zusammen zu Hause statt auszugehen; kleine Momente wachsen.",
+    "es": "Butsumetsu es tranquilo, pero la suerte en el amor va bien: cocinad juntos en casa en vez de salir.",
+    "fr": "Butsumetsu est calme, mais la chance en amour va bien : cuisinez ensemble à la maison plutôt que de sortir."
+   },
+   "action": {
+    "tr": "Sevdiğinle birlikte basit bir yemek yap",
+    "en": "Cook a simple meal with your dear one",
+    "ja": "大切な人と簡単な料理を作る",
+    "de": "Koch mit deinem Schatz etwas Einfaches",
+    "es": "Cocina algo sencillo con tu persona querida",
+    "fr": "Cuisine un plat simple avec ton cœur"
+   },
+   "remedy": null,
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_46",
+   "degree": "kyo",
+   "topic": "luck",
+   "ctx": "snow",
+   "color": "gray",
+   "item": "photo",
+   "time": "19:00–20:00",
+   "text": {
+    "tr": "Kar yollara çökmüş, şans da biraz yavaş; acele etme, eski bir fotoğrafa bakıp güzel bir anıyı hatırla.",
+    "en": "Snow has settled on the roads and luck moves slowly — don't rush; look at an old photo and recall a good memory.",
+    "ja": "雪で道もゆっくり、運ものんびりにゃ。急がずに古い写真を見て、いい思い出をひとつ。",
+    "de": "Schnee liegt auf den Straßen, das Glück geht langsam – eil dich nicht; sieh ein altes Foto an und denk an etwas Schönes.",
+    "es": "La nieve cubre las calles y la suerte va despacio: no corras; mira una foto antigua y recuerda un buen momento.",
+    "fr": "La neige couvre les routes, la chance avance lentement : ne te presse pas, regarde une vieille photo et un bon souvenir."
+   },
+   "action": {
+    "tr": "Bugün her yere beş dakika erken çık",
+    "en": "Leave five minutes early everywhere today",
+    "ja": "今日はどこへも5分早く出る",
+    "de": "Brich heute überall fünf Minuten früher auf",
+    "es": "Sal hoy cinco minutos antes a todas partes",
+    "fr": "Pars cinq minutes plus tôt partout aujourd'hui"
+   },
+   "remedy": {
+    "tr": "Falını bağla ve o anıyı birine anlat; paylaşılan sıcaklık karı eritir.",
+    "en": "Tie your fortune and share that memory with someone — shared warmth melts the snow.",
+    "ja": "おみくじを結んで、その思い出を誰かに話そう。分けたぬくもりが雪をとかすにゃ。",
+    "de": "Bind dein Los an und erzähl jemandem diese Erinnerung – geteilte Wärme schmilzt den Schnee.",
+    "es": "Ata tu fortuna y comparte ese recuerdo con alguien: el calor compartido derrite la nieve.",
+    "fr": "Noue ta fortune et raconte ce souvenir à quelqu'un : la chaleur partagée fait fondre la neige."
+   },
+   "added": "20261218"
+  },
+  {
+   "id": "g20261218b_47",
+   "degree": "shokichi",
+   "topic": "friends",
+   "ctx": "taian",
+   "color": "gold",
+   "item": "umbrella",
+   "time": "21:00–22:00",
+   "text": {
+    "tr": "Taian'ın huzurunda küçük bir dostluk şansı; bir arkadaşına ödünç aldığın bir şeyi teşekkürle geri ver.",
+    "en": "Taian's calm brings a small friendship blessing — return something you borrowed from a friend, with a thank-you.",
+    "ja": "大安のおだやかさに小さな友情運にゃ。借りていたものを友だちに「ありがとう」と返そう。",
+    "de": "Taians Ruhe bringt kleines Freundesglück – gib jemandem etwas Geliehenes mit einem Dankeschön zurück.",
+    "es": "La calma de Taian trae una pequeña suerte amistosa: devuelve a un amigo algo prestado, con un gracias.",
+    "fr": "Le calme de Taian apporte une petite chance amicale : rends à un ami une chose empruntée, avec un merci."
+   },
+   "action": {
+    "tr": "Ödünç aldığın bir şeyi geri ver",
+    "en": "Return something you borrowed",
+    "ja": "借りたものを返す",
+    "de": "Gib etwas Geliehenes zurück",
+    "es": "Devuelve algo que te prestaron",
+    "fr": "Rends une chose empruntée"
    },
    "remedy": null,
    "added": "20261218"
